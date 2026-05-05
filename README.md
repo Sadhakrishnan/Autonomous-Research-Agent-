@@ -76,27 +76,6 @@ streamlit run frontend/app.py
 Open the URL shown in the terminal (usually):
 http://localhost:8501
 
-## Project Structure
-
-research-agent/
-├── agents/
-│   ├── planner.py
-│   ├── researcher.py
-│   ├── summarizer.py
-│   ├── critic.py
-├── memory/
-│   └── vector_store.py
-├── tools/
-│   ├── search.py
-│   ├── scraper.py
-├── core/
-│   └── orchestrator.py
-├── api/
-│   └── main.py
-├── frontend/
-│   └── app.py
-└── requirements.txt
-
 ## Notes
 
 * Designed for modular experimentation with multi-agent workflows.
